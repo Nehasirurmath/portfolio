@@ -230,8 +230,13 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setShowAirlineModal(true)}
-                className="bg-emerald-500/10 border border-emerald-300/30 rounded-3xl p-8 text-left hover:bg-emerald-500/20 transition duration-300"
+                className="bg-emerald-500/10 border border-emerald-300/30 rounded-3xl p-6 text-left hover:bg-emerald-500/20 transition duration-300"
               >
+                <img
+                  src="/project-images/airline-cartoon.png"
+                  alt="Cartoon airplane representing an airline management system"
+                  className="mb-6 h-64 w-full rounded-2xl object-cover"
+                />
                 <h4 className="text-white text-2xl font-semibold mb-3">
                   Airline Management System
                 </h4>
@@ -243,8 +248,13 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setShowFoodModal(true)}
-                className="bg-orange-500/10 border border-orange-300/30 rounded-3xl p-8 text-left hover:bg-orange-500/20 transition duration-300"
+                className="bg-orange-500/10 border border-orange-300/30 rounded-3xl p-6 text-left hover:bg-orange-500/20 transition duration-300"
               >
+                <img
+                  src="/project-images/food-cartoon.png"
+                  alt="Cartoon burger representing a food ordering system"
+                  className="mb-6 h-64 w-full rounded-2xl object-cover"
+                />
                 <h4 className="text-white text-2xl font-semibold mb-3">
                   Food Ordering System
                 </h4>
@@ -313,7 +323,61 @@ export default function App() {
       </section>
 
       <section id="contact" className="max-w-6xl mx-auto px-10 py-24">
-        <h2 className="text-white text-5xl font-bold">Contact</h2>
+        <h2 className="text-white text-5xl font-bold mb-10">Contact</h2>
+
+        <form className="max-w-2xl space-y-6">
+          <div>
+            <label
+              htmlFor="contact-name"
+              className="block text-slate-200 text-lg font-medium mb-2"
+            >
+              Your Name
+            </label>
+            <input
+              id="contact-name"
+              type="text"
+              placeholder="Your name"
+              className="w-full rounded-2xl border border-white/10 bg-white/5 px-5 py-4 text-white placeholder:text-slate-400 outline-none transition duration-300 focus:border-emerald-300 focus:bg-white/10"
+            />
+          </div>
+
+          <div>
+            <label
+              htmlFor="contact-email"
+              className="block text-slate-200 text-lg font-medium mb-2"
+            >
+              Your Email Address
+            </label>
+            <input
+              id="contact-email"
+              type="email"
+              placeholder="your@email.com"
+              className="w-full rounded-2xl border border-white/10 bg-white/5 px-5 py-4 text-white placeholder:text-slate-400 outline-none transition duration-300 focus:border-emerald-300 focus:bg-white/10"
+            />
+          </div>
+
+          <div>
+            <label
+              htmlFor="contact-message"
+              className="block text-slate-200 text-lg font-medium mb-2"
+            >
+              Your Message
+            </label>
+            <textarea
+              id="contact-message"
+              rows="6"
+              placeholder="Write your message"
+              className="w-full resize-none rounded-2xl border border-white/10 bg-white/5 px-5 py-4 text-white placeholder:text-slate-400 outline-none transition duration-300 focus:border-emerald-300 focus:bg-white/10"
+            />
+          </div>
+
+          <button
+            type="submit"
+            className="bg-emerald-500 hover:bg-emerald-400 text-white px-10 py-4 rounded-2xl text-lg font-medium transition duration-300 shadow-lg"
+          >
+            Send Message
+          </button>
+        </form>
       </section>
 
       {showAirlineModal && (

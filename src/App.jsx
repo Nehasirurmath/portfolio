@@ -41,11 +41,6 @@ export default function App() {
       {/* Navbar */}
       <nav className="flex justify-between items-center px-16 py-8">
 
-        {/* Logo  */}
-        <h1 className="text-amber-300 text-2xl font-bold">
-          NS
-        </h1>
-
         {/* Nav Links */}
         <div className="flex gap-10 text-slate-300 text-lg font-medium">
           <a href="#about" className="hover:text-amber-300 transition duration-300">
@@ -145,13 +140,13 @@ export default function App() {
           {/* Left Side */}
           <div>
             <h2 className="text-white text-5xl font-bold">
-              About
+              About Me
             </h2>
           </div>
           {/* Right Side */}
           <div>
             <p className="text-gray-300 text-xl leading-relaxed">
-              I am a Software Developer at Publicis Sapient with
+              I am a passionate programmer with a profound interest in genAI and full stack .Currently,I'm working as a software Developer at  Publicis Sapient with
 
               experience in AI-powered analytics platforms,
 
@@ -159,13 +154,7 @@ export default function App() {
 
               and visualization workflows.
               <br /><br />
-              I have worked on scalable applications involving
-
-              FastAPI, React, Databricks, PostgreSQL, LLM
-
-              integrations, and data engineering solutions.
-              <br /><br />
-              In my free time, I enjoy watching series and listening to podcasts.
+              In my free time, I enjoy watching series, listening to podcasts and videography
             </p>
           </div>
         </div>

@@ -285,36 +285,61 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setSelectedDataProject("Data Profiler")}
-                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-8 text-left hover:bg-amber-500/20 transition duration-300"
+                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-6 text-left hover:bg-amber-500/20 transition duration-300"
               >
+                <img
+                  src="/project-images/data-profiler-cartoon.png"
+                  alt="Cartoon data profiler illustration"
+                  className="mb-6 h-64 w-full rounded-2xl object-cover"
+                />
                 <h4 className="text-white text-2xl font-semibold">Data Profiler</h4>
               </button>
               <button
                 type="button"
                 onClick={() => setSelectedDataProject("Synthetic Data Generator")}
-                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-8 text-left hover:bg-amber-500/20 transition duration-300"
+                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-6 text-left hover:bg-amber-500/20 transition duration-300"
               >
+                <img
+                  src="/project-images/synthetic-data-cartoon.png"
+                  alt="Cartoon synthetic data generator illustration"
+                  className="mb-6 h-64 w-full rounded-2xl object-cover"
+                />
                 <h4 className="text-white text-2xl font-semibold">Synthetic Data Generator</h4>
               </button>
               <button
                 type="button"
                 onClick={() => setSelectedDataProject("Schema Matcher")}
-                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-8 text-left hover:bg-amber-500/20 transition duration-300"
+                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-6 text-left hover:bg-amber-500/20 transition duration-300"
               >
+                <img
+                  src="/project-images/schema-matcher-cartoon.png"
+                  alt="Cartoon schema matcher illustration"
+                  className="mb-6 h-64 w-full rounded-2xl object-cover"
+                />
                 <h4 className="text-white text-2xl font-semibold">Schema Matcher</h4>
               </button>
               <button
                 type="button"
                 onClick={() => setSelectedDataProject("Insights IQ")}
-                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-8 text-left hover:bg-amber-500/20 transition duration-300"
+                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-6 text-left hover:bg-amber-500/20 transition duration-300"
               >
+                <img
+                  src="/project-images/insights-iq-cartoon.png"
+                  alt="Cartoon analytics dashboard illustration"
+                  className="mb-6 h-64 w-full rounded-2xl object-cover"
+                />
                 <h4 className="text-white text-2xl font-semibold">Insights IQ</h4>
               </button>
               <button
                 type="button"
                 onClick={() => setSelectedDataProject("Data Migration")}
-                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-8 md:col-span-2 text-left hover:bg-amber-500/20 transition duration-300"
+                className="bg-amber-500/10 border border-amber-300/30 rounded-3xl p-6 md:col-span-2 text-left hover:bg-amber-500/20 transition duration-300"
               >
+                <img
+                  src="/project-images/data-migration-cartoon.png"
+                  alt="Cartoon data migration pipeline illustration"
+                  className="mb-6 h-64 w-full rounded-2xl object-cover"
+                />
                 <h4 className="text-white text-2xl font-semibold">Data Migration</h4>
               </button>
             </div>
@@ -402,7 +427,7 @@ export default function App() {
                   1. Tech Stack Used
                 </h5>
                 <p className="text-gray-300">
-                  React, FastAPI, PostgreSQL, REST APIs, and Git.
+                  Springboot , Microservices , React, Mongodb.
                 </p>
               </div>
 
@@ -412,7 +437,7 @@ export default function App() {
                 </h5>
                 <p className="text-gray-300">
                   Built an airline management platform to manage flight schedules,
-                  bookings, and passenger workflows with a clean UI and reliable
+                  bookings, and passenger,admin workflows with a clean UI and reliable
                   backend services.
                 </p>
               </div>
